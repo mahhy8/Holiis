@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Para </title>
+
+        <style>
+
+            :root{
+            --fondo: #f3eee5;
+            --papel: #faf8f3;
+            --texto: #423a32;
+            --secundario: #897e70;
+            --detalle: #b5a38c;
+
+            --ancho: 760px;
+            --espacio: 28px;
+            }
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+body{
+    background: var(--fondo);
+    color: var(--texto);
+    font-family:'Times New Roman', Times, serif
+    min-height: 100vh;
+
+}
+
+.pagina{
+    width: 100%
+    min-height: 100vh;
+    padding: 65px var(--espacio);
+}
+.contenido{
+    width:100%;
+    max-width: var(--ancho);
+    margin: 0 auto;
+}
+header {
+    text-align: center;
+    margin-bottom: 65px;
+}
+.fecha{
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--secundario);
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 6vw, 43px);
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.subtitulo{
+    color: var(--secundario);
+    font-size:14px;
+    margin-top:15px
+}
+.c{
+    font-size: 17px;
+    line-height:2;
+    text-align: left;
+}
+.cp{
+    margin-bottom:28px;
+}
+.separador{
+    width:45px;
+    height: 1px;
+    background: var(--detalle);
+    margin: 45px auto;
+
+}
+.d{
+    margin-top: 80px;
+    font-family: Georgia, serif;
+    font-size:20px;
+}
+footer{
+    margin-top: 55px;
+    text-align: center;
+    color: var(--secundario);
+    font-size:12px;
+    letter-spacing: 1px;
+}
+.contenido{
+    animation: aparecer 1s ease;
+}
+
+@keyframes aparecer{
+    from{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+@media (max-width: 600px){
+    .pagina{
+        padding: 45px 23px;
+    }
+    header{
+        margin-bottom:45px;
+    }
+    .c{
+        font-size:16px;
+        line-height: 1.85;
+    }
+    .cp{
+        margin-bottom:24px;
+
+    }
+}
+        </style>
+    </head>
+
+    <body>
+
+        <main class="pagina">
+            <div class="contenido">
+
+                <header>
+                    <div class="fecha">
+                        18/12/2026
+                    </div>
+
+                    <h1>xd</h1>
+
+                    <div class="subtitulo">
+                        Bv
+                    </div>
+                </header>
+
+                <section class="c">
+                    <p>
+                        Hola
+                    </p>
+
+                    <p>
+                        textoo
+                    </p>
+
+                    <p>
+                        Lectura comoda
+                    </p>
+
+                    <p>
+                        continuar escribiende
+                    </p>
+
+                </section>
+                <div class="separador"></div>
+
+                <div class="despedida">
+                    Con carino.(aqui iba una enie pero no tengo enie en mi computadora jejej)
+                </div>
+
+                <footer>
+                    FIN 
+                </footer>
+                
+
+            </div>
+        </main>
+    </body>
+</html>
